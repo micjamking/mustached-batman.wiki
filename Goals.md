@@ -1,6 +1,4 @@
-# Goals 
-
-## Primary
+## Primary Goals
 - Learn how to build a "to-do" app
  - Learn how to persist data in the cloud
 - Learn new development tools
@@ -9,7 +7,7 @@
  - Write custom client-side MVC framework
 - Deploy to an app store
 
-## Secondary
+## Secondary Goals
 - Create a well-designed product
 - Help people get organized
 - Help people #GSD
