@@ -1,4 +1,3 @@
-## USE CASES:
 - Create a list
 - Edit a list
 - Delete a list
