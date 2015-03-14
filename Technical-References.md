@@ -1,4 +1,4 @@
-## TOOLS & COMPONENTS:
+## Tools & Components
 - Vanilla JS Client-side MVC Framework
 - Cloud Sync/Storage (Google, Wunderlist, Trello, Parse)
 - Chrome Dev Editor
